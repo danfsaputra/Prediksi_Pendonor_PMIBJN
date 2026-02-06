@@ -1,0 +1,5 @@
+Target,MAE_Bulanan,RMSE_Bulanan,R2_Bulanan
+AB_today,26.083,31.5,0.979
+A_today,43.267,54.484,0.955
+B_today,67.744,80.938,0.979
+O_today,49.777,61.615,0.989

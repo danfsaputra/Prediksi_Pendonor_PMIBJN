@@ -1,0 +1,4 @@
+Target,R2_Train,R2_Val,R2_Test,MAE_Train,MAE_Val,MAE_Test,RMSE_Train,RMSE_Val,RMSE_Test
+usia_17_24_today,0.961,0.932,0.976,2.35,3.431,2.932,5.322,7.348,4.637
+usia_25_44_today,0.972,0.932,0.941,4.229,7.157,6.499,5.7,9.494,9.154
+usia_45_70_today,0.972,0.932,0.94,2.112,3.588,3.268,2.853,4.739,4.61

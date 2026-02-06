@@ -1,0 +1,4 @@
+Target,MAE_Bulanan,RMSE_Bulanan,R2_Bulanan
+usia_17_24_today,20.286,26.34,0.997
+usia_25_44_today,50.73,55.645,0.994
+usia_45_70_today,25.968,28.263,0.994
